@@ -1,4 +1,4 @@
-module test-maybe-rust (test)
+module maybe-rust.test (test)
 
 import maybe.test (test)
 import maybe-rust
